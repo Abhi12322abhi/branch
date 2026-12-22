@@ -1,0 +1,31 @@
+how to create and connect git to git hub for new repo
+step 1
+git init
+step 2
+git add .
+step 3
+git commit -m "first code"
+4
+used to connect GitHub
+git remote add origin https://github.com/Abhi12322abhi/branching.git
+
+5 to push
+git push -u origin master
+
+create branch
+git branch feature
+
+used to switch branch
+git switch (branch name)
+
+rename branch name
+git branch -m dev
+
+we regularly we have to push after changing name by this command
+ git push origin dev
+
+
+delete branch name
+git push origin -d feature
+
+
